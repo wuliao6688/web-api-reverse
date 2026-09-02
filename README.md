@@ -36,7 +36,7 @@ bash install.sh
 
 ```
 帮我安装下这个skill：web-api-reverse
-项目地址：https://github.com/WhiteNightShadow/web-api-reverse
+项目地址：https://github.com/wuliao6688/web-api-reverse
 ```
 
 AI 会自动完成下载、配置，并在后续 JS 逆向相关任务中自动调用该 Skill。
@@ -48,19 +48,19 @@ AI 会自动完成下载、配置，并在后续 JS 逆向相关任务中自动�
 **Cursor：**
 
 ```bash
-git clone https://github.com/WhiteNightShadow/web-api-reverse.git ~/.cursor/skills/web-api-reverse
+git clone https://github.com/wuliao6688/web-api-reverse.git ~/.cursor/skills/web-api-reverse
 ```
 
 **Claude Code（Codex CLI）：**
 
 ```bash
-git clone https://github.com/WhiteNightShadow/web-api-reverse.git ~/.codex/skills/web-api-reverse
+git clone https://github.com/wuliao6688/web-api-reverse.git ~/.codex/skills/web-api-reverse
 ```
 
 **VSCode（Copilot / Cline 等插件）：**
 
 ```bash
-git clone https://github.com/WhiteNightShadow/web-api-reverse.git ~/.vscode/skills/web-api-reverse
+git clone https://github.com/wuliao6688/web-api-reverse.git ~/.vscode/skills/web-api-reverse
 ```
 
 > 安装完成后，AI Agent 会自动读取 `SKILL.md` 获取 JS 逆向分析能力。当你在对话中涉及接口签名分析、反爬对抗、动态 Cookie、混淆 JS、WASM 或浏览器环境调试等场景时，Skill 会自动激活。
